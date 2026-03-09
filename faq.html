@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — Zenith Corporation</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.faq-body{padding:8rem 8vw;max-width:880px;}
+.faq-body h1{font-family:var(--serif);font-size:clamp(2rem,4vw,4rem);font-weight:300;color:var(--ink);margin-bottom:3rem;line-height:1.1;}
+.faq-body h1 em{font-style:italic;color:var(--gold);}
+.faq-item{border-bottom:1px solid var(--line);padding:1.8rem 0;cursor:none;}
+.faq-q{font-family:var(--serif);font-size:1.2rem;font-weight:500;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+.faq-q .faq-toggle{color:var(--gold);font-size:1.4rem;flex-shrink:0;transition:transform .3s;font-family:var(--sans);font-weight:300;}
+.faq-a{font-size:.9rem;color:var(--mid);line-height:1.85;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s ease;}
+.faq-item.open .faq-a{max-height:600px;padding-top:1rem;}
+.faq-item.open .faq-toggle{transform:rotate(45deg);}
+.faq-a ul{margin:.5rem 0 0 1rem;}
+.faq-a ul li{margin-bottom:.3rem;}
+</style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav id="mainNav">
+  <a href="index.html" class="zc-logo" aria-label="Zenith Corporation">
+  <span class="zc-box">
+    <span class="zc-icon">
+      <svg viewBox="0 0 52 52" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+        <defs><clipPath id="zclip"><circle cx="26" cy="26" r="22"/></clipPath></defs>
+        <circle cx="26" cy="26" r="22" fill="white"/>
+        <g clip-path="url(#zclip)">
+          <circle cx="26" cy="26" r="22" fill="white"/>
+          <path d="M4 34 Q16 50 48 34 Q40 48 26 49 Q12 48 4 34Z" fill="#f07820"/>
+          <path d="M4 26 Q16 16 48 26 Q48 34 4 34Z" fill="#0aabab"/>
+          <path d="M6 18 Q18 8 46 18 Q47 22 48 26 Q16 16 4 26 Q4 22 6 18Z" fill="#f07820"/>
+          <path d="M26 4 Q40 4 46 18 Q18 8 6 18 Q12 4 26 4Z" fill="#0aabab"/>
+        </g>
+        <circle cx="26" cy="26" r="22" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+      </svg>
+    </span>
+    <span class="zc-text">
+      <span class="zc-zenith">ZENITH</span>
+      <span class="zc-corp">CORPORATION</span>
+    </span>
+  </span>
+</a>
+  <ul class="nav-links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="case-studies.html">Case Studies</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/919083420420" target="_blank" class="nav-whatsapp" title="Chat on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
+  <button class="nav-hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div style="padding-top:var(--nav-h);">
+<div class="faq-body">
+  <div class="tag">FAQ</div>
+  <h1>Frequently Asked <em>Questions</em></h1>
+
+  <div class="faq-item">
+    <div class="faq-q">What services does Zenith Corporation provide? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Zenith provides consulting across six core areas: operational strategy and process optimization; organizational and HR advisory; technology and AI integration; feasibility studies and project structuring in hospitality and real estate; compliance and risk management; and strategic advisory and private market search.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">What industries does Zenith work with? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Zenith primarily works with hospitality and real estate projects, small and medium enterprises (SMEs), supply chain and logistics businesses, and financial services firms. The consulting frameworks developed by Zenith can be applied across many industries.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">How does Zenith maintain client confidentiality? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Zenith Corporation follows strict confidentiality practices. Client information shared during engagements is protected through professional discretion and formal agreements where applicable. Any case studies referenced publicly are anonymized unless explicit client permission is granted.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">How do I engage Zenith Corporation for consulting services? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Consulting engagements typically begin with:</p><ul><li>Initial discussion or consultation</li><li>Scope definition</li><li>Engagement letter and agreement</li><li>Project execution and delivery</li></ul><p>You may contact Zenith via the website contact form or by email to initiate a discussion.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Does Zenith provide feasibility studies for hospitality projects? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Yes. Zenith conducts comprehensive feasibility studies that include market research and competitor mapping, financial modeling (IRR, DSCR analysis), brand positioning recommendations, and project structuring for investors and developers.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Does Zenith work with early-stage businesses? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Yes. Zenith frequently works with startups and SMEs to help establish structured operations, governance frameworks, and scalable workflows. Early-stage engagements often focus on SOP design, organizational structure, and operational foundations.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Does Zenith provide ongoing advisory after a project? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Depending on the engagement, Zenith may provide project-based consulting, operational restructuring assignments, or ongoing strategic advisory. Terms are agreed upon at engagement inception.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">What AI and technology tools does Zenith use? <span class="faq-toggle">+</span></div>
+    <div class="faq-a"><p>Zenith integrates enterprise-grade tools including Anthropic Claude Pro, Perplexity Pro, Notion AI, Lucidchart, Power BI, Asana, Argus Enterprise, CoStar, and STR (Smith Travel Research) — selecting the right combination for each engagement's specific requirements.</p></div>
+  </div>
+
+  <div style="margin-top:3rem;">
+    <p style="font-size:.9rem;color:var(--mid);">Have a question not covered here?</p>
+    <a href="contact.html" class="btn-primary" style="margin-top:1rem;display:inline-block;">Get in Touch →</a>
+  </div>
+</div>
+</div>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="zc-logo" aria-label="Zenith Corporation">
+  <span class="zc-box">
+    <span class="zc-icon">
+      <svg viewBox="0 0 52 52" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+        <defs><clipPath id="zclip"><circle cx="26" cy="26" r="22"/></clipPath></defs>
+        <circle cx="26" cy="26" r="22" fill="white"/>
+        <g clip-path="url(#zclip)">
+          <circle cx="26" cy="26" r="22" fill="white"/>
+          <path d="M4 34 Q16 50 48 34 Q40 48 26 49 Q12 48 4 34Z" fill="#f07820"/>
+          <path d="M4 26 Q16 16 48 26 Q48 34 4 34Z" fill="#0aabab"/>
+          <path d="M6 18 Q18 8 46 18 Q47 22 48 26 Q16 16 4 26 Q4 22 6 18Z" fill="#f07820"/>
+          <path d="M26 4 Q40 4 46 18 Q18 8 6 18 Q12 4 26 4Z" fill="#0aabab"/>
+        </g>
+        <circle cx="26" cy="26" r="22" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+      </svg>
+    </span>
+    <span class="zc-text">
+      <span class="zc-zenith">ZENITH</span>
+      <span class="zc-corp">CORPORATION</span>
+    </span>
+  </span>
+</a>
+      <p class="footer-tagline">A boutique consultancy delivering operational strategy, AI integration, feasibility studies, and compliance advisory across India.</p>
+      <div class="footer-contact-info">
+        <div>501, 5th Floor, Shapath 1, SG Highway<br>Bodakdev, Ahmedabad, Gujarat 380054</div>
+        <div style="margin-top:.6rem;"><a href="https://wa.me/919083420420" target="_blank" style="color:#25D366;text-decoration:none;display:inline-flex;align-items:center;gap:.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp Us</a></div>
+        <div><a href="mailto:info@zencorp.co.in">info@zencorp.co.in</a></div>
+      </div>
+    </div>
+    <div class="footer-col"><h5>Legal</h5><ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms & Conditions</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul></div>
+    <div class="footer-col"><h5>Company</h5><ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-col"></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 Zenith Corporation. All Rights Reserved.</span><span>zencorp.co.in</span></div>
+</footer>
+<script src="main.js"></script>
+<script>
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      item.classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>
